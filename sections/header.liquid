@@ -1,0 +1,33 @@
+{%- liquid
+  assign logo_alt_text = shop.name
+-%}
+
+<header class="header" role="banner">
+  <div class="header__content">
+    <a href="{{ '/' | relative_url }}" class="header__logo">
+      {% if shop.logo %}
+        <img 
+          src="{{ shop.logo.src | img_url: '100x100' }}" 
+          alt="{{ logo_alt_text }}"
+          class="logo"
+        >
+      {% else %}
+        <span>{{ shop.name }}</span>
+      {% endif %}
+    </a>
+  </div>
+</header>
+
+<style>
+  .header {
+    padding: 1rem;
+  }
+  
+  .header__logo {
+    text-decoration: none;
+  }
+  
+  .logo {
+    max-height: 100px;
+  }
+</style>

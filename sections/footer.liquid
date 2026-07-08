@@ -1,0 +1,22 @@
+{%- liquid
+  assign footer_text = 'Copyright © ' | append: 'now' | date: '%Y' | append: ' ' | append: shop.name
+-%}
+
+<footer class="footer" role="contentinfo">
+  <div class="footer__content">
+    <p class="footer__copyright">{{ footer_text }}</p>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background-color: #f5f5f5;
+    padding: 2rem;
+    text-align: center;
+    margin-top: 3rem;
+  }
+  
+  .footer__copyright {
+    margin: 0;
+  }
+</style>

@@ -1,0 +1,13 @@
+{
+  "name": "touri-store-theme",
+  "version": "1.0.0",
+  "description": "A modern Shopify theme for Touri Store",
+  "scripts": {
+    "develop": "shopify theme dev",
+    "build": "shopify theme check",
+    "deploy": "shopify theme push"
+  },
+  "devDependencies": {
+    "@shopify/theme-cli": "^3.0.0"
+  }
+}

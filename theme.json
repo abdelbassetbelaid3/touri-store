@@ -1,0 +1,13 @@
+{
+  "name": "Touri Store Theme",
+  "description": "A modern Shopify theme for Touri Store",
+  "version": "1.0.0",
+  "presets": {
+    "Default": {
+      "colors": {
+        "primary": "#000000",
+        "secondary": "#FFFFFF"
+      }
+    }
+  }
+}
